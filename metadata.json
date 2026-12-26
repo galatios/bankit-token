@@ -1,0 +1,8 @@
+{
+  "name": "Bankit",
+  "symbol": "BANKIT",
+  "description": "BANKIT testnet token for Bankit, the private company discovery game. Testnet only, no real value.",
+  "decimals": 9,
+  "icon_url": "https://raw.githubusercontent.com/galatios/bankit-token/main/bankit.png",
+  "project_url": "https://bankit.club"
+}
